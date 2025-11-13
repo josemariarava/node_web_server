@@ -1,0 +1,21 @@
+{
+  "name": "proyecto-web-server",
+  "version": "0.0.1",
+  "description": "Proyecto de Web Server para curso de NodeJs",
+  "main": "src/app.js",
+  "scripts": {
+    "dev": "nodemon src/app.js",
+    "build-css": "tailwindcss -i src/input.css -o public/output.css --watch"
+  },
+  "author": "Jose Maria",
+  "license": "ISC",
+  "devDependencies": {
+    "nodemon": "^3.1.11",
+    "tailwindcss": "^3.4.0"
+  },
+  "dependencies": {
+    "dotenv": "^17.2.3",
+    "env-var": "^7.5.0",
+    "express": "^5.1.0"
+  }
+}

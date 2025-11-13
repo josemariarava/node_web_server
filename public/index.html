@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Red Social</title>
+    <!-- <link rel="stylesheet" href="style.css"> -->
+
+    <!-- Tailwind CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Grape+Nuts&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Grape+Nuts&family=Outfit:wght@100..900&display=swap"
+        rel="stylesheet">
+
+    <style>
+        .grape-nuts-font {
+            font-family: 'Grape Nuts', cursive;
+        }
+
+        * {
+            font-family: "Outfit", sans-serif;
+            ;
+        }
+    </style>
+
+
+</head>
+
+<body class="bg-gradient from-blue-50 to-purple-100 min-h-screen p-6">
+
+    <div class="max-w-2xl mx-auto">
+        <header class="text-center mb-8">
+            <h1 class="grape-nuts-font text-5xl font-bold text-purple-600 mb-2">Red Social Cautivo de Ayabaca</h1>
+
+            <h2 class="text-xl text-gray-600">¿Qué estás pensando?</h2>
+        </header>
+
+        <form id="postForm" onsubmit="event.preventDefault(); postData()"
+            class="bg-white rounded-lg shadow-md p-6 mb-8">
+            <div class="mb-4">
+                <label for="postTitle" class="block text-gray-700 font-medium mb-2">Título:</label>
+                <input type="text" id="postTitle" required
+                    class="w-full px-3 py-2 border border-gray-300 rounded-md focus:outline-none focus:ring-2 focus:ring-purple-500">
+            </div>
+
+            <div class="mb-4">
+                <label for="postBody" class="block text-gray-700 font-medium mb-2">Comentario:</label>
+                <textarea id="postBody" required rows="4"
+                    class="w-full px-3 py-2 border border-gray-300 rounded-md focus:outline-none focus:ring-2 focus:ring-purple-500"> </textarea>
+            </div>
+
+            <button type="submit"
+                class="w-full bg-purple-600 hover:bg-purple-700 text-white font-medium py-2 px-4 rounded-md transition duration-200">Enviar</button>
+        </form>
+
+        <div id="postList" class="space-y-4">
+
+        </div>
+
+        <script src="script.js"></script>
+
+    </div>
+
+    <!-- <h1>Red Social Cautivo de Ayabaca</h1>
+    <h2>¿Qué estás pensando?</h2>
+    <form id="pstForm" onsubmit="event.preventDefault(); postData()" action="">
+        <label for="postTitle">Título</label>
+        <input type="text" id="postTitle" required>
+        <label for="postBody">Comentario</label>
+        <input type="text" id="postBody" required>
+        <button type="submit">Enviar</button>
+    </form>
+
+    <ul id="postList"></ul>
+
+    <script src="script.js"></script> -->
+
+</body>
+
+</html>
